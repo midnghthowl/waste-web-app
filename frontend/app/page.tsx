@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import {ArrowRight, Recycle, Leaf, ScanLine, ShieldCheck, Zap,} from "lucide-react";
+import WasteClassifier from "@/components/waste/WasteClassifier";
 
 export default function Home() {
   return (
@@ -228,6 +229,11 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Waste Classifier */}
+      <section id="classifier" className="bg-white px-8 py-24">
+        <WasteClassifier />
+      </section>
+      
       {/* Footer */}
       <footer
         id="about"
