@@ -220,12 +220,4 @@ These metrics provide an overview of the model's classification performance acro
 - Optimize inference latency for real-time applications.
 - Deploy the application to a cloud environment.
 
-## Author
 
-**WASTAL — AI-Powered Waste Classification**
-
-Developed as an Artificial Intelligence and Computer Vision project.
-
----
-
-*WASTAL aims to support smarter waste management through the application of Deep Learning and Computer Vision.*
